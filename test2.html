@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="background-color: cornflowerblue;">
+    <fieldset>
+        <legend>YOUR DETAILS</legend>
+            <ul>
+                <li>name:</li><input type="text" placeholder="enter name">
+                <li>email</li><input type="email" placeholder="enter your email">
+            </ul>        
+    </fieldset>
+    </div>
+    <div style="background-color: dimgrey;"> 
+    <fieldset>
+        <legend>YOUR REVIEWS </legend>
+        <p>how did you hear about us?
+        <select name="select" id="a">answer here
+            <option disabled selected value="answer here">answer here</option>
+            <option value="google">google</option>
+            <option value="youtube">youtube</option>
+            <option value="tiktok">tiktok</option>
+            <option value="instagram">instagram</option>
+        </select>
+        </p>
+        <p>would you visit again ? <br>
+            <input type="radio" name="1" id="a">
+            <label for="a">yes</label><br>
+            <input type="radio" name="1" id="b">
+            <label for="a">no</label><br>
+            <input type="radio" name="1" id="c">
+            <label for="a">maybe</label><br>
+        </p>
+        <p>comment:
+            <input required type="text" name="search" id="search">
+        </p>
+        <label>
+            <input type="checkbox" name="updates" checked> Sign me up for email updates
+        </label><br><br>
+        <input type="submit" name="submit" id="submit">
+    </fieldset>
+    </div>
+</body>
+</html>
